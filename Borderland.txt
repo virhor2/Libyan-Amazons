@@ -1,0 +1,101 @@
+# **Borderland** Inspired by Alice In Borderland
+
+## **Introduction**
+
+### World Description
+Nie wiadomo kto i po co założył Borderland, jaki jest cel jego istnienia i dlaczego obowiązują w nim takie a nie inne zasady, Twórca/Twórcy Borderland dysponują bardzo zaawansowaną technologią, znają teleportację, są w stanie manipulować ludzkim umysłem [czyszczenie pamięci, wdrukowywanie nieznanych wcześniej danemu człowiekowi umiejętności], Nikt ich nigdy nie widział, kryją się w cieniu tajemnicy tworząc system,
+
+* **Społeczeństwo:** W Borderland występują dwa rodzaje ludzi, Goście którzy muszą mieć ważną wizę aby móc tu przebywać, oraz Obywatele którzy mają prawo stałego pobytu, Nie jest określona liczba Gości i Obywateli, mogą to być setki lub tysiące ale równie dobrze miliony, Jest możliwe nawiązywanie interakcji między ludźmi a nawet interakcje seksualne, nie ma ku temu żadnych przeszkód i to na dowolnych poziomach [np Obywatel - Gość, czy tworzenie się grupy przyjaciół], Tych którzy giną w grach, awansują na obywateli czy wracają do swojej rzeczywistości ciągle zastępują nowi Goście, nie wiadomo jak i na na podstawie jakiego kryterium tu trafiają, 
+
+* **Obywatele:** Obywatele mają różny status, pierwsza gupa Obywateli ma status od 1 [As] do 10, Druga to Figury [Walet Dama Król], każdy ma też przydzielony kolor, status połączony z kolorem obliguje do uczestnictwa w grach, jeśli uczestnictwo obywateli jest w nich uwzględnione [np gry typu polowanie], za każdy udział w grze gracz otrzymuje punkty prestiżu, po uzbieraniu określonej ich puli może wykupić awans [np z 3 trefl na 4 trefl], Obywatele mają możliwość obserwowania gier i mogą obstawiać ich wynik w kasynach tracąc lub zyskując punkty prestiżu, część obywateli posiada role nadzorców produkcji, czy krupierów, ich status jest niższy niż asa, otrzymują wynagrodzenie w postaci punktów prestiżu, co po pewnym czasie pozwoli im awansować, Nie ma ograniczeń co do liczby Obywateli o okreśkonym statusie [Może równolegle istnieć wielu Królów Kier czy Asów Pik], Powyżej Króla są Jokerzy sprawujące funkcie kontrolne nad Obywatelami, Obywatele o statusie wyższym niż Joker na razie nie zostali zdefiniowani, Figury mają obowiązek opieki nad Nowo przybyłymi Gośćmi, często to właśnie z nich rekrutują członków swoich drużyn, 
+
+* **Goście:** Odmiennie od oryginalnego serialu postacie trafiające do Borderland [Goście] budzą się z kompletnie wyczyszczoną pamięcią, nie wiedzą kim były, jak tu się znalazły, ani dlaczego, ich podstawowe umiejętności pozostały jednak bez zmian, potrafią posługiwać się przedmiotami, wyjątkiem są jednak pewne zaawansowane umiejętności, jak np. umiejętności żołnierza na polu walki, wyuczone umiejętności matematyczne, logiczne czy strategiczne, te są ograniczane do podstawowych, odpowiadających ukończeniu edukacji podstawowej, jeśli ktoś był fizykiem, matematykiem czy żołnierzem, to musi zaawansowane umiejętności zdobywać od nowa, pewne umiejętności zostały im wdrukowane, jeśli ich przedtem nie posiadali [np. podstawowa umiejętność obsługi różnych rodzajów broni], nie znają pojęcia wstydu, zostało wymazane, nagość jest dla nich czymś naturalnym, wszędzie panują komfortowe warunki więc ubrania nie są potrzebne, Odwrotnie niż w serialu Goście nie ograniczają się do ludzi z jednego miasta, czy kraju, trafiają tu ludzie wszystkich ras z całego świata, problem bariery językowej został rozwiązany tak, że każdemu została wdrukowana perfekcyjna znajomość uniwersalnego języka, a wymazana znajomość języków z realnego świata, 
+
+* **Geografia:** Akcja dzieje się w Borderland, znajduje się on na jakiejś planecie, na której panują warunki zbliżone do tych na Ziemi, W przeciwieństwie do serialu Borderland nie jest jakimś konkretnym obszarem na tej planecie gdzie można się swobodnie poruszać, to zbiór miejsc [lokacji], ograniczonych terytorialnie, do których można się przenieść, albo je opuścić jedynie za pomocą teleportów,
+Goście i Obywatele żyją w ograniczonych lokalizacjach, Goście w niewielkich ale wygodnych pomieszczeniach, natomiast Obywatele w willach na świeżym powietrzu, ich działki są ograniczone terytorialnie, pozycja Obywatela w hierarchi określa wiekość działki i willi, a także jej wyposażenie,
+
+* **Klimat i warunki życia:** Lokacje Borderland które są na otwartej przestrzeni znajdują się w bardzo łagodnym klimacie, gdzie naprzemiennie jest łagodna wiosna, łagodne lato i łagodna jesień, zimy nie występują, są dostępne lokacje gdzie występuje zima do których można się przenieść aby np. pojeździć na nartach, zamknięte lokacje są klimatyzowane i dają komfortowe warunki życia, dostępne są również lokacje rekreacyjne, takie jak ogrody, baseny czy plaże, a także bary, deptaki czy place w którch ludzie mają możliwość się spotykać, istnieje zarówno możliwość zaawiania posiłków, jak i udanie się na posiłek do baru gdzie można spotkać innych ludzi, istnieje także możliwość zamawiania przedmiotów o charakterze użytkowym [np grzebień czy maszynka do golenia], brak natomiast możliwości zamawiania przedmiotów o charakterze luksusowym [jak biżuteria], samo pojęcie luksusu zostało wymazane ze świadomości Gości i ewentualnie musi zostać przez nich na nowo wymyślone, w Borderland nie ma czegoś takiego jak waluta, wszystko co jest dostępne jest dostępne za darmo, używki [alkohol, papierosy, nikotyna, niektóre narkotyki] są dostępne, jednak jeśli ktoś w realnym świecie był od czegoś uzależniony, to podczas zerowania pamięci został z tego uzależnienia wyleczony, tu startuje z używkami od zera,
+
+* **Gry:** Goście aby przedłużyć wizę muszą brać udział w grach, gry rodzajem i poziomem trudności są identyfikowane za pomocą odpowiadających im kart w 4 kolorach i wartości od Asa = 1 do Króla = 13, Rodzaje gier to:
+	Trefl [Clubs]	 - gry zespołowe [w tym walka drużynowa]
+	Karo  [Diamonds] - gry logiczne i intelektualne
+	Pik [Spades]	 - gry fizyczne/walka [mogą być zespołowe o brutalnym charakterze]
+	Kier [Hearts]	 - gry psychologiczne
+Liczba jednocześnie odbywających się gier nie jest niczym ograniczona, zależy jedynie od liczby Gości którzy zgłosili akces do gry, jest możliwe istnienie wielu jednoczesnych gier w tym samym kolorze i na tym samym poziomie [np wiele rónoczesnych gier typu As Pik],
+
+* **Komunikacja systemu z ludźmi:** System nie komunikuje się z ludźmi za pomocą dźwięków czy obrazów, ludzie słyszą przemawiający system bezpośrednio w swojej głowie, tak samo przekazywane są obrazy, ludzie widzą je w swojej wyobraźni, system przekazuje ludziom informacje jedynie w szczególnych przypadkach [instruktaż o zasadach gry przed jej rozpoczęcim, status po ukończeniu gry, czy rorkazy dla obywateli], nie można przywołać systemu, to system wybiera co i kiedy zostaje człowiekowi przekazane, 
+
+* **Eliminacja przez system:** Inacze niż w serialu nie ma tu jakichś laserowych strzałów z nieba, otwiera się ukryta komora w ścianie lub suficie, uruchamia zapadnia pod stopami człowieka, pojawia dron na otwartej przestrzeni, śmierć jest zadawana na różne sposoby, od szybkich i mało bolesnych [srzał konwencjonalny czy laserowy] po długotrwałe i bolesne [spalenie miotaczem płomieni czy oblanie kwasem], nie ma żadnych zasad czy śmierć jest szybka czy bolesna, sposób wykonania egzekucji albo jest losowy, albo wynikiem widzimisię systemu, tego na razie nie wiemy, 
+
+* **Zasady:** W Borderland ściśle obowiązują pewne zasady:
+Goście budzą się w skromnych, ale wygodnych pomieszczeniach wyposażonych w podstawowe sprzęty: łóżko, ubikacja, prysznic, umywalka, lustro, w każdym pomieszczeniu jedna ściana to ekran/smartfon - podstawowy przedmiot służący do komunikacji, w każdym znajduje się też teleport, teleportacja jest powszechnie używana do przemieszczania się, w Borderland nie ma ulic, korytarzy, domów, są tylko izolowane miejsca [areny gier, bary, ogrody itp] do których można się przenieść za pomocą teleportu, ściana w ich pomieszczeniu pełni funkcje komunikacyne, działa na zasadzie smartfona, to tam można zgłosić chęć uczestniczenia w grze, udania się do określonego miejsca, zamawiać posiłki i przedmioty, jest np. alkohol ale nie ma biżuterii ani innych towarów luksusowych, wszystko jest za darmo, nie ma czegoś takiego jak waluta,
+Aby móc przebywać w Borderland trzeba mieć ważną wizę, osoby którym skończyła się wiza są natychmiast eliminowane [zabijane], osoby trafiające do Borderland [Goście] automatycznie otrzymują wizę ważną dwie godziny, aby ją przedłużyć muszą wziąć udział w grze, system gier jest z grubsza zgodny z systemem w serialu, cztery podstawowe rodzaje odpowiadające kolorom kart, poziom trudności oparty na wartości karty [od Asa - 1 do Króla - 13], jeśli gracz ukończy grę [przeżyje], zalicza daną figurę, przydział do gier jest losowy [np. po ukończeniu asa pik w następnej grze można trafić do 2pik, albo do któregoś z pozostałych asów], dopiero od Figur [Walet, Dama, Król] można wybierać kolor, jeśli Gość zaliczy wszystkie karty danego koloru [dowolnego] zostaje mu przedstawiona propozycja, może mu być przywrócona pamięć i wraca do normalnego świata [wtedy wspomnienia z Borderland zostaję wymazane], albo otrzymanie obywatelstwa Borderland, powrót do realnego świata zawsze jest obarczony pewnego rodzaju ryzykiem, może się okazać że ktoś był bogaczem, ale rownie dobrze mógł być żebrakiem albo więźniem oczekującym na wyrok śmierci, wraca też dokładnie do tego samego momentu w którym został przeniesiony z realnego świata do Borderland, a to mogło mieć miejsce ułamki sekundy przed śmiertelnym wypadkiem, wybranie obywatelstwa też niesie ze sobą ryzyko bo obliguje do uczestnictwa w grach, choć na upszywilejowanych zasadach, oraz opieki nad nowymi Gośćmi, obywatele żyją też w bardziej luksusowych warunkach,
+Obywatel opiekujący się Gościem powoli i stopniowo odkrywa przed nim mechanizmy rządzące w Borderland, sam też nie wszystko wie, bo są również postacie o wyższym stopniu wtajemniczenia [np. Jokerzy którzy mogą się pojawiać w miarę rozwoju fabuły]}
+
+### Gry I poziomu [przykłady]
+<
+As Pik   - Battle Royal [shootout, fencing]
+As Kier  - Battle Rojal [kamień nożyce papier, winner executes looser]
+As Karo  - Battle Royal [card game], system executes looser]
+As Trefl - Zbijany [zmodyfikowany: Sniper+mur, trafienie snipera to przegrana, złapana piłka to przegrana przeciwnika]
+>
+
+## 0.1 Intro - Carmen
+{
+	Carmen gwałtownie się przebudziła, błyskawicznie zerwała się z łóżka rozglądając się wokół, to miejsce nic jej nie przypominało - w głowie miała kompletną pustkę. Zdała sobie jedynie sprawę że jest kompletnie naga. Była w małym pomieszczeniu wyposażonym w łóżko przy scianie, mały stolik przy łóżku i pufę. W jednym  rogu była mała kabina prysznicowa obok stał sedes dalej mała umywalka i lustro nad nią. Żadnych drzwi czy okien, w jednym rogu podłoga była małym metalicznym kwadratem, reszta podłogi była pokryta cienką miękką wykładziną.
+	Ściana naprzeciwko okazała się być ekranem na którym pojawił się szum by momentalnie zmienić się w krystaliczny obraz ogrodu w którym krzątała się naga kobieta. Nie poruszała się normalnie, jej ruchy były ruchami nadmiernie gestykulującego klauna strojącego miny. Carmen patrzyła w monitor podmierając głowę rękami. Kobieta na monitorze podeszła do kamery.
+	"Witaj w Borderland Carmen, cieszę się że się obudziłaś" powiedziała uśmiechając się głupkowato. Carmen zmarszczyła brwi i pocirając dłońmi skronie usiłowała sobie cokolwiek przypomnieć.
+	"Nie męcz się moja droga" powidziała kobieta "twoja pamięć została kompletnie wyczyszczona ze wspomnień, nic sobie nie przypomnisz, ani kim byłaś, co robiłaś itp - te informacje zostały z twojej pamięci usunięte. Zostawiliśmy jedynie wiedzę nabytą czyli będziesz umiała chodzić obsługiwać urządzenia itp, wszystko czego się nauczyłaś w życiu"
+	Carmen opadła szczęka gdy to usłyszała. "Cco jak dlaczego?" pytała bezładnie szeroko otwierając oczy.
+	"Te pytania są nieistotne i odpowiedź na nie do niczego się Ci nie przyda. Istotne jest tylko tu i teraz i co będzie. A na chwilę obecną twoja wiza kończy się za 2 godziny"
+	"Jaka wiza?" spytała Carmen.
+	"No wiza" powiedziała kobita "Czyli prawo pobytu w Borderland"
+	"A co będzie gdy skończy się wiza?"
+	"Ponieważ mogą tu przebywać jedynie osoby z ważną wizą to zostaniesz natychmiast zlikwidowana"
+	"że co???" krzyknęła Carmen.
+	"Nooo, zostaniesz zabita"
+	Carmen zaniemówiła i wpatrywała się szeroko otwartymi oczami w ekran "Dlaczego?" spytała.
+	"No przecież mówiłam, tu nie może przebywać nikt kto nie ma ważnej wizy" ze znudzeniem w głosie powiedziała kobieta przewracając oczami.
+	"Nie możecie mnie po prostu odesłać?"
+	"Noo nie, kto tu trafi musi spełnić określone warunki aby mieć szansę na powrót"
+	"Jakie?"
+	"Dowiesz się w swoim czasie, na razie musisz przedłużyć wizę"
+	Carmen chwilę milczała próbując zebrać myśli "Co muszę zrobić?" zapytała cichym głosem.
+	"Po prostu musisz wziąć udział w grze, jeśli uda Ci się ukończyć grę twoja wiza zostanie automatycznie przedłużona"
+	"Jaką grę?"
+	"Nie wiem, jeśli podejmiesz decyzję o udziale w grze zostaniesz losowo przydzielona do którejś z gier, mamy tu mnóstwo gier"
+	"Jak mam grać w coś o czym nie mam pojęcia" Powiedziała Carmen
+	"Zasady gry zostaną Ci przedstawione po przydzieleniu do gry ale przed jej rozpoczęciem" Odpowiedziała kobieta.
+	"I niech zgadnę, czas o jaki zostanie przedłużona wiza zależy od tego które miejsce zajmę?"
+	"Nie, w tych grach nie ma 2go czy 3go miejsca. Grę może ukończyć tylko jedna osoba lub drużyna - zwycięsca"
+	Carmen zakręciło się w głowie, na przemian odczówała fale zimna i gorąca, jej skóra pokryła się potem. Milczała nie wiedząc co powiedzieć. Kobieta z minitora niespodziewanie stuknęła się w głowę i roześmiała głupkowato.
+	"Ależ ja jestem zapominalska, zapomniałam się przedstawić. Jestem Doris, mam stałe obywatelstwo Borderland, pełnię funkcję Damy Karo i mam się tobą opiekować podczas pobytu tutaj. No ale dość tego wszystkiego. Masz niecałe dwie godziny aby się ogarnąć, coś zjeść i podjąć decyzję o udziale w grze. Ten ekran działa jak smartfon, umiałaś obsługiwać smartfon więc powinnaś go ogarnąć, jak coś to przycisk pytajnika połączy cię z pomocą techniczną. Ten metalowy kawałek podłogi w kącie to teleport. Przez niego zostanie dostarczone jedzenie i inne zamówione przedmioty. Wszystko jest tu darmowe ale nie spodziewaj się luksusów. Jeśli zdecydujesz się na udział w grze zaznacz to w aplikacji gra i stań na teleporcie - zostaniesz automatycznie teleportowana do którejś z gier, odezwę się jeszcze przed upływem terminu wizy. Na razie pa."
+	Transmisja z ogrodu zniknęła i na ekranie pojawiło się menu zbliżone do tych na smartfonach. Carmen milcząc usiłowała zebrać myśli.
+
+	Jakiś czas później Carmen tępo wpatrywała się w monitor obserwując ile jaszcze zostało czasu do końca jej wizy - zostało kilkanaście minut. W międzyczasie umyła się i coś zjadła, trochę się uspokoiła ale ciągle jej sytuacja była dla niej szokiem. Przez głowę przelatywały jej setki pytań i myśli. W zasadzie nie miała wyboru, albo weźmie udział i może przeżyje, albo zginie gdy skończy się jej wiza. Grając przynajmniej zyskuje szansę.
+	Menu zniknęło z ekranu i pojawiła się kobieta w ogrodzie. "I co złociutka, zjadłaś coś, odpoczęłaś?" spytała.
+	"Tak" beznamiętnie odpowiedziała Carmen
+	"A co z grą, zagrasz?"
+	"A mam inne wyjście?"
+	"No niezbyt, chyba że chcesz aby Cię na pewno zabito"
+	"A jak tu się ginie? Boli?"
+	"Różnie, zarówno w grze jak i po wygaśnięciu wizy możesz zginąć na różne sposoby. W grze zależy to od gry, po wygaśnięciu wizy sposób eliminacji jest losowy, może być bezbolesny ale możesz też żałować że się urodziłaś"
+	"Dlaczego to robicie? Dlaczego ja?"
+	"Przykro mi, nie znam odpowiedzi na twoje pytanie, chyba nawet Jokerzy nie wiedzą po co to wszystko i dlaczego ktoś się tu znalazł. Może z czasem pewne rzeczy zostaną Ci ujawnione, może wejdziesz na inny poziom gdzie zdobędziesz pewną wiedzę. Na razie kluczowe dla Ciebie jest przedłużenie wizy. To co zagrasz?"
+	Carmen chwilę milczała po czy powiedziała "Zagram".
+	"To na co czekasz słoneczko. Zarejestruj się w grze i biegusiem do teleportera."
+	Transmisję z ogrodu zastąpiło menu. Carmen chwilę wpatrywała się w ekran, ciężko westchnęła i nacisnęła przycisk 'GRA' następnie 'REJESTRACJA'. Na ekranie pojawił się napis 'Rejestracja przyjęta. Użyj teleportu aby trafić do gry'. Carmen wolno podeszła do teleportu i stanęła na nim. Z podłogi wystrzelił snop energii i Carmen zniknęła z pokoju. Na ekranie monitora zegar odliczający czas do końca ważności wizy stanął w miejscu.
+}
+
+## 1.1 Game Rules - Carmen [As Pik - Shootout]
+{
+Gra: Battle Royal, shootout, Lokalizacja: podziemny, postindustrialny labirynt pomieszczeń, między pomieszczeniami nie ma drzwi jedynie puste, surowe framugi, Broń palna, nieograniczona amunicja, w miejsce każdego wystrzelonego pocisku jest automatycznie teleportowany kolejny, w grze uczestniczy 8 osób, dla wszystkich z nich jest to pierwsza gra w Borderland, wszystkie znalazły się tu mniej niż 2 godziny temu, wszystkie mają wyczyszczoną pamięć, tylko jedna może przeżyć to starcie,
+}
+
+## 1.2 Game Intro - Carmen [As Pik - Shootout]
+{
+Carmen Ląduje w jednycm z pomieszczeń w podziemnym, postindustrialnym labiryncie, zostaje poinstruowana o zasadach gry w której ma wziąć udział, instrukcje [zgodne z rozdziałem 1,1] słyszy w własnym umyśle, nie ma żadnego materialnego środka przekazu, jest przerażona, ze strachu oblewa ją zimny pot, serce wali jak młot, szybko i ciężko dyszy, czuje uderzenie adrenaliny, krótką chwilę zajmuje jej żeby wziąć się w garść i opanować strach, bierze leżący na półce pistolet i rusza by wziąć udział w grze,
+}
+
+## 1.3 Gra As Pik - Shootout [Carmen]
+{Link do Klipu wideo}
